@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coupe du monde 2026 — Horizons</title>
+  <link href="main.css" rel="stylesheet">
+  <link href="CDM.css" rel="stylesheet">
+  <link href="a-propos.css" rel="stylesheet">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1 class="site-title">L'ÉQUIPE <span class="title-accent">HORIZONS</span></h1>
+  </header>
+
+  <div class="layout">
+
+    <nav class="sidenav" aria-label="Navigation principale">
+      <p class="sidenav-section">Navigation</p>
+      <ul>
+        <li><a href="javascript:void(0);" id="btn-accueil" class="nav-link active" onclick="afficherPage('accueil', this)"><span class="nav-icon">&#8962;</span> Accueil</a></li>
+        <li><a href="javascript:void(0);" id="btn-cdm" class="nav-link" onclick="afficherPage('cdm', this)"><span class="nav-icon">&#127942;</span> Coupe du monde</a></li>
+        <li><a href="javascript:void(0);" id="btn-jeu" class="nav-link" onclick="afficherPage('jeu', this)"><span class="nav-icon">&#129513;</span> Le Jeu de la Grille</a></li>
+        <li><a href="javascript:void(0);" id="btn-equipes" class="nav-link" onclick="afficherPage('equipes', this)"><span class="nav-icon">&#128101;</span> Équipes</a></li>
+        <li><a href="javascript:void(0);" id="btn-calendrier" class="nav-link" onclick="afficherPage('calendrier', this)"><span class="nav-icon">&#128197;</span> Calendrier</a></li>
+        <li><a href="javascript:void(0);" id="btn-stats" class="nav-link" onclick="afficherPage('stats', this)"><span class="nav-icon">&#128202;</span> Statistiques</a></li>
+      </ul>
+
+      <p class="sidenav-section">Rubriques</p>
+      <ul>
+        <li><a href="javascript:void(0);" id="btn-videos" class="nav-link" onclick="afficherPage('videos', this)"><span class="nav-icon">&#127909;</span> Vidéos</a></li>
+        <li><a href="javascript:void(0);" id="btn-analyses" class="nav-link" onclick="afficherPage('analyses', this)"><span class="nav-icon">&#128240;</span> Analyses</a></li>
+        <li><a href="javascript:void(0);" id="btn-podcasts" class="nav-link" onclick="afficherPage('podcasts', this)"><span class="nav-icon">&#127897;</span> Podcasts</a></li>
+      </ul>
+
+      <p class="sidenav-section">Mon compte</p>
+      <ul>
+        <li><a href="javascript:void(0);" id="btn-profil" class="nav-link" onclick="afficherPage('profil', this)"><span class="nav-icon">&#128100;</span> Profil</a></li>
+        <li><a href="javascript:void(0);" id="btn-favoris" class="nav-link" onclick="afficherPage('favoris', this)"><span class="nav-icon">&#11088;</span> Favoris</a></li>
+      </ul>
+    </nav>
+
+    <main class="main">
+
+      <div id="page-accueil" class="content-page">
+        <h1>Coupe du monde 2026 : Le coup d'envoi de la révolution sportive</h1>
+        <p>Le monde du football a basculé dans une nouvelle ére.</p>
+        <p>Co-organisée par un trio inédit :</p>
+        
+        <ul class="pays-tags">
+          <li>les États-Unis</li>
+          <li>le Mexique</li>
+          <li>le Canada</li>
+        </ul>
+
+        <p>La Coupe du Monde 2026 devient officiellement celle de tous les records.</p>
+        <p>
+          Pour la première fois de l'histoire, ce ne sont plus 32 mais 48 nations qui s'affrontent sur le terrain, offrant un total de 104 matchs étalés sur un rythme effréné. Des stades mythiques comme l'Azteca de Mexico jusqu'à la grande finale prévue à New York, cette édition redéfinit totalement le format de la compétition avec l'apparition des seizièmes de finale.
+        </p>
+        <p class="accroche">Accrochez-vous, la plus grande compétition de l'histoire du football bat son plein !</p>
+
+        <section class="une-section">
+          <h2 class="une-grand-titre">à la une</h2>
+          <div class="une-conteneur">
+            <div class="une-media">
+              <img src="https://www.leparisien.fr/resizer/G5SaOgzY_fIwoQgNFguDww0q3oo=/932x582/cloudfront-eu-central-1.images.arcpublishing.com/leparisien/L3QS45JI5ZADTNTJIDMWDKTYYA.jpg" alt="Vitinha Portugal">
+            </div>
+            <div class="une-texte">
+              <span class="une-categorie">Seleção</span>
+              <h3 class="une-titre">Vitinha, Le Nouveau Maestro Qui Affole Le Mondial</h3>
+              <p class="une-description">
+               Si le portugal a concédé un nul frustrant pour une entrée en lice contre la RD Congo, tout les experts et grands médias sportifs sont d'accord: la Seleção possède le meilleur milieu de terrain de toute la compétition, guidé par Vitinha ce milieu est le plus complet de la compétition.
+             </p>
+            </div>
+          </div>
+        </section>
+        <div class="subscription-banner">
+          <div class="banner-left">
+            <div class="brand">
+              <span class="red-bar"></span>
+              <h2>HORIZONS</h2>
+            </div>
+            <h1>LE FOOTBALL SANS <br><span class="highlight">LIMITES</span></h1>
+            <p class="description">
+              Accédez à toutes nos analyses, reportages exclusifs et suivez chaque match en temps réel.
+            </p>
+            <div class="tags">
+              <span class="tag">✓ Accès illimité</span>
+              <span class="tag">✓ Sans publicité</span>
+              <span class="tag">✓ Résiliable</span>
+            </div>
+          </div>
+          <div class="banner-right">
+            <div class="price-container">
+              <span class="currency">€</span>
+              <span class="price">0,99</span>
+            </div>
+            <p class="duration">le 1er mois · <span class="sub-text">puis 9,99€/mois</span></p>
+            <button class="subscribe-btn">S'ABONNER</button>
+            <a href="#" class="conditions">*Voir conditions sur le site Horizons</a>
+          </div>
+        </div>
+      </div> 
+
+      <div id="page-cdm" class="content-page" style="display: none;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+          <div>
+            <h1>Mon Tableau de Pronostics</h1>
+            <p style="color: #666; margin: 5px 0 0 0;">Personnalisez les équipes des 16es, puis cliquez sur un drapeau/nom pour le faire monter !</p>
+          </div>
+          <button onclick="reinitialiserPronos()" style="background: var(--rouge); color: white; border: none; padding: 8px 16px; cursor: pointer; font-weight: bold; text-transform: uppercase; font-size: 0.8rem;">Réinitialiser</button>
+        </div>
+        
+        <div class="arbre-container">
+          <div class="tour">
+            <h2 style="font-size:0.9rem; border-bottom:2px solid #111; padding-bottom: 5px;">16es de finale</h2>
+            <div class="match-prediction" id="m1">
+              <div class="equipe-prono" onclick="promouvoir('m1', 'equipeA', 'm5', 'haut')">
+                <input type="text" class="nom-eq-input" id="m1-eqA" value="France" onchange="sauvegarderScores()" onclick="event.stopPropagation();">
+                <input type="number" class="score-prono" id="m1-scA" min="0" onchange="sauvegarderScores()" onclick="event.stopPropagation();">
+              </div>
+              <div class="equipe-prono" onclick="promouvoir('m1', 'equipeB', 'm5', 'haut')">
+                <input type="text" class="nom-eq-input" id="m1-eqB" value="Maroc" onchange="sauvegarderScores()" onclick="event.stopPropagation();">
+                <input type="number" class="score-prono" id="m1-scB" min="0" onchange="sauvegarderScores()" onclick="event.stopPropagation();">
+              </div>
+            </div>
+            <div class="match-prediction" id="m2">
+              <div class="equipe-prono" onclick="promouvoir('m2', 'equipeA', 'm5', 'bas')">
+                <input type="text" class="nom-eq-input" id="m2-eqA" value="Argentine" onchange="sauvegarderScores()" onclick="event.stopPropagation();">
+                <input type="number" class="score-prono" id="m2-scA" min="0" onchange="sauvegarderScores()" onclick="event.stopPropagation();">
+              </div>
+              <div class="equipe-prono" onclick="promouvoir('m2', 'equipeB', 'm5', 'bas')">
+                <input type="text" class="nom-eq-input" id="m2-eqB" value="Portugal" onchange="sauvegarderScores()" onclick="event.stopPropagation();">
+                <input type="number" class="score-prono" id="m2-scB" min="0" onchange="sauvegarderScores()" onclick="event.stopPropagation();">
+              </div>
+            </div>
+          </div>
+
+          <div class="tour">
+            <h2 style="font-size:0.9rem; border-bottom:2px solid #111; padding-bottom: 5px;">8es de finale</h2>
+            <div class="match-prediction" id="m5">
+              <div class="equipe-prono" onclick="promouvoir('m5', 'equipeA', 'm7', 'haut')">
+                <span class="nom-eq" id="m5-eqA"><i>Vainqueur M1</i></span>
+                <input type="number" class="score-prono" id="m5-scA" min="0" onchange="sauvegarderScores()" onclick="event.stopPropagation();">
+              </div>
+              <div class="equipe-prono" onclick="promouvoir('m5', 'equipeB', 'm7', 'bas')">
+                <span class="nom-eq" id="m5-eqB"><i>Vainqueur M2</i></span>
+                <input type="number" class="score-prono" id="m5-scB" min="0" onchange="sauvegarderScores()" onclick="event.stopPropagation();">
+              </div>
+            </div>
+          </div>
+
+          <div class="tour">
+            <h2 style="font-size:0.9rem; border-bottom:2px solid #111; padding-bottom: 5px;">Quarts</h2>
+            <div class="match-prediction" id="m7">
+              <div class="equipe-prono" onclick="promouvoir('m7', 'equipeA', 'm8', 'haut')">
+                <span class="nom-eq" id="m7-eqA"><i>À déterminer</i></span>
+                <input type="number" class="score-prono" id="m7-scA" min="0" onchange="sauvegarderScores()" onclick="event.stopPropagation();">
+              </div>
+              <div class="equipe-prono" onclick="promouvoir('m7', 'equipeB', 'm8', 'bas')">
+                <span class="nom-eq" id="m7-eqB"><i>À déterminer</i></span>
+                <input type="number" class="score-prono" id="m7-scB" min="0" onchange="sauvegarderScores()" onclick="event.stopPropagation();">
+              </div>
+            </div>
+          </div>
+
+          <div class="tour">
+            <h2 style="font-size:0.9rem; color:var(--rouge); border-bottom:2px solid var(--rouge); padding-bottom: 5px;">Finale</h2>
+            <div class="match-prediction" id="m8" style="border-left-color: var(--rouge);">
+              <div class="equipe-prono" style="cursor: default;">
+                <span class="nom-eq" id="m8-eqA"><i>Finaliste 1</i></span>
+              </div>
+              <div class="equipe-prono" style="cursor: default;">
+                <span class="nom-eq" id="m8-eqB"><i>Finaliste 2</i></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> 
+
+      <div id="page-jeu" class="content-page" style="display: none;">
+        <div class="jeu-header">
+          <h1>Foot Grid — Édition Coupe du Monde</h1>
+          <p>Trouvez un joueur correspondant à l'intersection de chaque ligne et colonne !</p>
+        </div>
+
+        <div class="grid-wrapper">
+          <table class="foot-grid">
+            <thead>
+              <tr>
+                <th class="grid-corner">Horizons</th>
+                <th class="grid-label">France</th>
+                <th class="grid-label">Brésil</th>
+                <th class="grid-label">Argentine</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="grid-label">Real Madrid</td>
+                <td class="grid-cell" onclick="ouvrirBoiteSaisie(0, 0, 'Real Madrid', 'France')"><span id="cell-0-0"></span></td>
+                <td class="grid-cell" onclick="ouvrirBoiteSaisie(0, 1, 'Real Madrid', 'Brésil')"><span id="cell-0-1"></span></td>
+                <td class="grid-cell" onclick="ouvrirBoiteSaisie(0, 2, 'Real Madrid', 'Argentine')"><span id="cell-0-2"></span></td>
+              </tr>
+              <tr>
+                <td class="grid-label">FC Barcelone</td>
+                <td class="grid-cell" onclick="ouvrirBoiteSaisie(1, 0, 'FC Barcelone', 'France')"><span id="cell-1-0"></span></td>
+                <td class="grid-cell" onclick="ouvrirBoiteSaisie(1, 1, 'FC Barcelone', 'Brésil')"><span id="cell-1-1"></span></td>
+                <td class="grid-cell" onclick="ouvrirBoiteSaisie(1, 2, 'FC Barcelone', 'Argentine')"><span id="cell-1-2"></span></td>
+              </tr>
+              <tr>
+                <td class="grid-label">Juventus</td>
+                <td class="grid-cell" onclick="ouvrirBoiteSaisie(2, 0, 'Juventus', 'France')"><span id="cell-2-0"></span></td>
+                <td class="grid-cell" onclick="ouvrirBoiteSaisie(2, 1, 'Juventus', 'Brésil')"><span id="cell-2-1"></span></td>
+                <td class="grid-cell" onclick="ouvrirBoiteSaisie(2, 2, 'Juventus', 'Argentine')"><span id="cell-2-2"></span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div id="boite-recherche" class="search-overlay" style="display:none;">
+          <div class="search-box">
+            <h3 id="search-title">Trouver un joueur</h3>
+            <input type="text" id="input-joueur" placeholder="Ex: Zinedine Zidane, Messi..." autocomplete="off">
+            <div class="search-buttons">
+              <button onclick="validerJoueur()" class="btn-valider">Valider</button>
+              <button onclick="fermerBoiteSaisie()" class="btn-annuler">Annuler</button>
+            </div>
+            <p id="error-msg" style="color:var(--rouge); font-weight:bold; margin-top:10px; display:none;">Ce joueur ne correspond pas aux critères !</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="page-equipes" class="content-page" style="display: none;">
+        <h1>Équipes participantes à la Coupe du monde 2026</h1>
+        <p class="bloc-stats">48 nations · 12 groupes · 104 matchs</p>
+        <h3>Un format inédit pour des chocs imprévisibles.</h3>
+        <p>Avec l'introduction des seizièmes de finale, le chemin vers le sacre mondial devient un véritable marathon. Pour les nations favorites, l'erreur n'est plus permise dès la phase de poules, sous peine de croiser une grosse équipe dès le premier tour à élimination directe.</p>
+        <p>Qui saura imposer son rythme ? Les grosses nations parviendront-elles à assumer leur statut, ou assisterons-nous à l'avènement d'un vainqueur inédit ?</p>
+        <p><strong>Découvrez ci-dessous la composition des groupes et les forces en présence pour cette aventure historique :</strong></p>
+
+        <div class="grille-groupes">
+          <div class="groupe"><strong>Groupe A</strong> <span>Mexique, Afrique du Sud, Corée du Sud, Rép. Tchèque</span></div>
+          <div class="groupe"><strong>Groupe B</strong> <span>Canada, Bosnie, Qatar, Suisse</span></div>
+          <div class="groupe"><strong>Groupe C</strong> <span>Brésil, Maroc, Haïti, Écosse</span></div>
+          <div class="groupe"><strong>Groupe D</strong> <span>États-Unis, Paraguay, Australie, Turquie</span></div>
+          <div class="groupe"><strong>Groupe E</strong> <span>Allemagne, Curaçao, Côte d'Ivoire, Équateur</span></div>
+          <div class="groupe"><strong>Groupe F</strong> <span>Pays-Bas, Japon, Suède, Tunisie</span></div>
+          <div class="groupe"><strong>Groupe G</strong> <span>Belgique, Égypte, Iran, Nouvelle-Zélande</span></div>
+          <div class="groupe"><strong>Groupe H</strong> <span>Espagne, Cap-Vert, Arabie Saoudite, Uruguay</span></div>
+          <div class="groupe"><strong>Groupe I</strong> <span>France, Sénégal, Irak, Norvège</span></div>
+          <div class="groupe"><strong>Groupe J</strong> <span>Argentine, Algérie, Autriche, Jordanie</span></div>
+          <div class="groupe"><strong>Groupe K</strong> <span>Portugal, RD Congo, Ouzbékistan, Colombie</span></div>
+          <div class="groupe"><strong>Groupe L</strong> <span>Angleterre, Croatie, Ghana, Panama</span></div>
+        </div>
+
+        <p class="accroche">Les 48 nations entrent en lice pour le plus grand trophée de tous les temps !</p>
+        <p class="lien-bas"><a href="javascript:void(0);" onclick="afficherPage('accueil', document.getElementById('btn-accueil'))">Retour à l'accueil</a></p>
+      </div>
+
+      <div id="page-calendrier" class="content-page" style="display: none;">
+        <h1 class="page-titre-interne">Calendrier Officiel FIFA — Phase de Poules</h1>
+        
+        <div class="calendrier-journee">
+          <h2 class="journee-titre">Jeudi 11 Juin 2026 — Journée 1</h2>
+          <div class="match-card">
+            <div class="match-statut heure">TERMINÉ</div>
+            <div class="match-equipes">
+              <span class="equipe">Mexique</span>
+              <span class="score-direct" style="background-color: var(--anthracite);">2</span>
+              <span class="separateur">-</span>
+              <span class="score-direct" style="background-color: var(--anthracite);">0</span>
+              <span class="equipe">Afrique du Sud</span>
+            </div>
+            <div class="match-info">Groupe A · Mexico</div>
+          </div>
+        </div>
+
+        <div class="calendrier-journee">
+          <h2 class="journee-titre">Lundi 22 Juin 2026 — Aujourd'hui</h2>
+          <div class="match-card">
+            <div class="match-statut heure">19:00</div>
+            <div class="match-equipes">
+              <span class="equipe">Argentine</span>
+              <span class="score-vide"></span>
+              <span class="separateur">vs</span>
+              <span class="score-vide"></span>
+              <span class="equipe">Autriche</span>
+            </div>
+            <div class="match-info">Groupe J · Dallas</div>
+          </div>
+          <div class="match-card">
+            <div class="match-statut heure">23:00</div>
+            <div class="match-equipes">
+              <span class="equipe">France</span>
+              <span class="score-vide"></span>
+              <span class="separateur">vs</span>
+              <span class="score-vide"></span>
+              <span class="equipe">Irak</span>
+            </div>
+            <div class="match-info">Groupe I · Philadelphie</div>
+          </div>
+        </div>
+
+        <div class="calendrier-journee">
+          <h2 class="journee-titre">Mardi 23 Juin 2026 — Demain</h2>
+          <div class="match-card">
+            <div class="match-statut heure">19:00</div>
+            <div class="match-equipes">
+              <span class="equipe">Portugal</span>
+              <span class="score-vide"></span>
+              <span class="separateur">vs</span>
+              <span class="score-vide"></span>
+              <span class="equipe">Ouzbékistan</span>
+            </div>
+            <div class="match-info">Groupe K · Houston</div>
+          </div>
+        </div>
+      </div> 
+
+      <div id="page-stats" class="content-page" style="display: none;">
+        <h1>Statistiques de la Compétition</h1>
+        <p>Les données de performance des équipes et meilleurs buteurs s'afficheront ici.</p>
+      </div>
+      <div id="page-videos" class="content-page" style="display: none;">
+        <h1>Vidéos & Replays</h1>
+        <p>Retrouvez ici les résumés de tous les matchs.</p>
+      </div>
+      <div id="page-analyses" class="content-page" style="display: none;">
+        <h1>Analyses & Décryptages</h1>
+        <p>Les articles de fond de la rédaction sur l'évolution tactique du tournoi.</p>
+      </div>
+      <div id="page-podcasts" class="content-page" style="display: none;">
+        <h1>Podcasts Horizons</h1>
+        <p>Écoutez nos consultants débriefer les journées de compétition.</p>
+      </div>
+      <div id="page-favoris" class="content-page" style="display: none;">
+        <h1>Mes Équipes & Articles Favoris</h1>
+        <p>Retrouvez ici tout votre contenu personnalisé.</p>
+      </div>
+
+      <div id="page-profil" class="content-page" style="display: none;">
+        <div class="form-conteneur">
+          <h2 class="form-titre">Créer un compte</h2>
+          <form action="#" method="POST">
+            <div class="form-groupe">
+              <label for="nom">Nom d'utilisateur</label>
+              <input type="text" id="nom" name="username" placeholder="Choisissez un pseudo" required>
+            </div>
+            <div class="form-groupe">
+              <label for="email">Adresse Email</label>
+              <input type="email" id="email" name="email" placeholder="exemple@mail.com" required>
+            </div>
+            <div class="form-groupe">
+              <label for="mdp">Mot de passe</label>
+              <input type="password" id="mdp" name="password" placeholder="Au moins 8 caractères" required>
+            </div>
+            <button type="submit" class="btn-inscription">S'inscrire</button>
+          </form>
+        </div>
+      </div> 
+
+    </main>
+
+    <aside class="sidebar" id="barre-scores">
+      <p class="sb-titre">Derniers résultats</p>
+      <p class="sb-match"><span class="team-left">Pays-Bas</span> <span class="sb-score">5 – 1</span> <span class="team-right">Suède</span></p>
+      <p class="sb-match"><span class="team-left">Allemagne</span> <span class="sb-score">2 – 1</span> <span class="team-right">Côte d'Ivoire</span></p>
+      <p class="sb-match"><span class="team-left">Espagne</span> <span class="sb-score">4 – 0</span> <span class="team-right">Arabie S.</span></p>
+
+      <p class="sb-titre">Ce soir (22/06)</p>
+      <p class="sb-match"><span class="team-left">Argentine</span> <span class="sb-heure">19h00</span> <span class="team-right">Autriche</span></p>
+      <p class="sb-match"><span class="team-left">France</span> <span class="sb-heure">23h00</span> <span class="team-right">Irak</span></p>
+
+      <p class="sb-titre">Chocs de demain</p>
+      <p class="sb-match"><span class="team-left">Portugal</span> <span class="sb-vs">vs</span> <span class="team-right">Ouzbékistan</span></p>
+    </aside>
+
+  </div> 
+
+  <script>
+  function afficherPage(idPage, elementClique) {
+    const pages = document.querySelectorAll('.content-page');
+    pages.forEach(page => page.style.display = 'none');
+
+    const pageCible = document.getElementById('page-' + idPage);
+    if (pageCible) {
+      pageCible.style.display = 'block';
+    } else {
+      console.warn("La page 'page-" + idPage + "' n'est pas encore créée.");
+    }
+
+    const liens = document.querySelectorAll('.nav-link');
+    liens.forEach(lien => lien.classList.remove('active'));
+    
+    if (elementClique) {
+      elementClique.classList.add('active');
+    }
+  }
+
+  // JEU DE LA GRILLE (FOOT GRID) - BASE DE DONNÉES COMPLÈTE
+  const baseJoueurs = [
+    { nom: "Zinedine Zidane", clubs: ["Real Madrid", "Juventus"], nationalite: "France" },
+    { nom: "Kylian Mbappé", clubs: ["Real Madrid"], nationalite: "France" },
+    { nom: "Karim Benzema", clubs: ["Real Madrid"], nationalite: "France" },
+    { nom: "Thierry Henry", clubs: ["FC Barcelone"], nationalite: "France" },
+    { nom: "Jules Koundé", clubs: ["FC Barcelone"], nationalite: "France" },
+    { nom: "Ronaldo", clubs: ["Real Madrid", "FC Barcelone"], nationalite: "Brésil" },
+    { nom: "Vinicius Jr", clubs: ["Real Madrid"], nationalite: "Brésil" },
+    { nom: "Ronaldinho", clubs: ["FC Barcelone"], nationalite: "Brésil" },
+    { nom: "Neymar Jr", clubs: ["FC Barcelone"], nationalite: "Brésil" },
+    { nom: "Lionel Messi", clubs: ["FC Barcelone"], nationalite: "Argentine" },
+    { nom: "Angel Di Maria", clubs: ["Real Madrid", "Juventus"], nationalite: "Argentine" },
+    { nom: "Paulo Dybala", clubs: ["Juventus"], nationalite: "Argentine" },
+    { nom: "Adrien Rabiot", clubs: ["Juventus"], nationalite: "France" },
+    { nom: "Paul Pogba", clubs: ["Juventus"], nationalite: "France" },
+    { nom: "Danilo", clubs: ["Juventus", "Real Madrid"], nationalite: "Brésil" }
+  ];
+
+  let celluleActive = null;
+
+  function ouvrirBoiteSaisie(ligne, colonne, club, pays) {
+    celluleActive = { ligne, colonne, club, pays };
+    document.getElementById('search-title').innerText = `${club} × ${pays}`;
+    document.getElementById('input-joueur').value = '';
+    document.getElementById('error-msg').style.display = 'none';
+    document.getElementById('boite-recherche').style.display = 'flex';
+  }
+
+  function fermerBoiteSaisie() {
+    document.getElementById('boite-recherche').style.display = 'none';
+  }
+
+  function validerJoueur() {
+    const proposition = document.getElementById('input-joueur').value.trim().toLowerCase();
+    const joueurTrouve = baseJoueurs.find(j => 
+      j.nom.toLowerCase() === proposition &&
+      j.clubs.includes(celluleActive.club) &&
+      j.nationalite === celluleActive.pays
+    );
+
+    if (joueurTrouve) {
+      const idCase = `cell-${celluleActive.ligne}-${celluleActive.colonne}`;
+      const caseElement = document.getElementById(idCase);
+      
+      caseElement.innerText = joueurTrouve.nom;
+      caseElement.parentElement.classList.remove('cell-success');
+      void caseElement.parentElement.offsetWidth; // Force le redémarrage de l'animation
+      caseElement.parentElement.classList.add('cell-success');
+      
+      fermerBoiteSaisie();
+      verifierGrilleComplete();
+    } else {
+      document.getElementById('error-msg').style.display = 'block';
+    }
+  }
+
+  function verifierGrilleComplete() {
+    const casesReussies = document.querySelectorAll('.cell-success').length;
+    
+    if (casesReussies === 9) {
+      for (let i = 0; i < 100; i++) {
+        const confetti = document.createElement('div');
+        confetti.classList.add('confetti');
+        confetti.style.left = Math.random() * 100 + 'vw';
+        confetti.style.delay = Math.random() * 2 + 's';
+        confetti.style.backgroundColor = ['#2ecc71', '#3498db', '#e74c3c', '#f1c40f', '#9b59b6'][Math.floor(Math.random() * 5)];
+        confetti.style.transform = `scale(${Math.random() * 1.5})`;
+        document.body.appendChild(confetti);
+        
+        setTimeout(() => confetti.remove(), 3000);
+      }
+      
+      setTimeout(() => {
+        alert("Félicitations ! Tu as entièrement complété la grille Horizons ! 🏆");
+      }, 500);
+    }
+  }
+
+  // LOGIQUE TABLEAU DES PRONOSTICS
+  function promouvoir(idMatchActuel, equipeCliquee, idMatchSuivant, position) {
+    let suffixe = (equipeCliquee === 'equipeA') ? 'eqA' : 'eqB';
+    let elementSource = document.getElementById(`${idMatchActuel}-${suffixe}`);
+    let nomEquipe = elementSource.tagName === 'INPUT' ? elementSource.value : elementSource.innerText;
+    if(!nomEquipe || nomEquipe.includes('Vainqueur') || nomEquipe.includes('déterminer') || nomEquipe.includes('Finaliste')) return;
+    let cibleSuffixe = (position === 'haut') ? 'eqA' : 'eqB';
+    let caseCible = document.getElementById(`${idMatchSuivant}-${cibleSuffixe}`);
+    if (caseCible) {
+      caseCible.innerText = nomEquipe;
+      sauvegarderScores();
+    }
+  }
+
+  function sauvegarderScores() {
+    let donneesPronos = {};
+    document.querySelectorAll('.nom-eq-input').forEach(el => donneesPronos[el.id] = el.value);
+    document.querySelectorAll('.nom-eq').forEach(el => donneesPronos[el.id] = el.innerText);
+    document.querySelectorAll('.score-prono').forEach(el => donneesPronos[el.id] = el.value);
+    localStorage.setItem('mes_pronos_2026', JSON.stringify(donneesPronos));
+  }
+
+  function chargerPronos() {
+    let sauvegardes = localStorage.getItem('mes_pronos_2026');
+    if (!sauvegardes) return;
+    let donnees = JSON.parse(sauvegardes);
+    for (let id in donnees) {
+      let el = document.getElementById(id);
+      if (el) {
+        if (el.tagName === 'INPUT') {
+          el.value = donnees[id];
+        } else {
+          el.innerHTML = donnees[id];
+        }
+      }
+    }
+  }
+
+  function reinitialiserPronos() {
+    if(confirm("Effacer tous vos pronostics ?")) {
+      localStorage.removeItem('mes_pronos_2026');
+      window.location.reload();
+    }
+  }
+
+  window.onload = chargerPronos;
+  </script>
+</body>
+</html>

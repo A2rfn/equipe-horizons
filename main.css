@@ -1,0 +1,1014 @@
+/* ============================================
+   main.css — feuille consolidée
+   Fusion de : style.css + CDM.css + a-propos.css
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Barlow+Condensed:wght@400;600;700&display=swap');
+
+/* --- Tokens --- */
+:root {
+  --rouge:      #E8000F;
+  --rouge-dark: #B50009;
+  --noir:       #0F0F0F;
+  --anthracite: #1C1C1C;
+  --gris-fonce: #2E2E2E;
+  --gris-moyen: #767676;
+  --gris-clair: #F0F0F0;
+  --blanc:      #FFFFFF;
+  --or:         #C8A84B;
+
+  --font-titre: 'Oswald', 'Arial Narrow', sans-serif;
+  --font-corps: 'Source Serif 4', Georgia, serif;
+  --font-label: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+
+  --max-width:   860px;
+  --col-padding: 2rem;
+}
+
+/* --- Reset & base --- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { font-size: 16px; }
+
+body {
+  background-color: var(--gris-clair);
+  color: var(--noir);
+  font-family: var(--font-corps);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* --- Bandeau supérieur --- */
+body::before {
+  content: "L'ÉQUIPE 21  ·  ÉDITION SPÉCIALE  ·  COUPE DU MONDE 2026";
+  display: block;
+  background-color: var(--rouge);
+  color: var(--blanc);
+  font-family: var(--font-label);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-align: center;
+  padding: 7px var(--col-padding);
+  text-transform: uppercase;
+}
+
+/* --- Conteneur principal --- */
+body > * {
+  max-width: var(--max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--col-padding);
+  padding-right: var(--col-padding);
+}
+
+/* --- Filet rouge avant le H1 --- */
+body > h1 {
+  padding-top: 3rem;
+  padding-bottom: 0;
+  position: relative;
+  margin-top: 0;
+}
+
+body > h1::before {
+  content: '';
+  display: block;
+  height: 4px;
+  background: var(--rouge);
+  width: 72px;
+  margin-bottom: 1.25rem;
+}
+
+/* --- Manchette principale (H1) --- */
+h1 {
+  font-family: var(--font-titre);
+  font-size: clamp(2rem, 5.5vw, 3.6rem);
+  font-weight: 700;
+  line-height: 1.05;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  color: var(--noir);
+  margin-bottom: 1.5rem;
+}
+
+h1 em {
+  font-style: normal;
+  color: var(--rouge);
+}
+
+/* --- Paragraphes courants --- */
+p {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: #222;
+  margin-bottom: 1.2rem;
+}
+
+/* --- Liens boutons --- */
+a {
+  font-family: var(--font-label);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--blanc);
+  background-color: var(--rouge);
+  text-decoration: none;
+  padding: 8px 20px;
+  display: inline-block;
+  transition: background-color 0.15s ease;
+}
+
+a:hover,
+a:focus {
+  background-color: var(--rouge-dark);
+  outline: none;
+}
+
+/* --- Pied de page --- */
+body::after {
+  content: "© L'Équipe 21  ·  Tous droits réservés";
+  display: block;
+  background-color: var(--anthracite);
+  color: var(--gris-moyen);
+  font-family: var(--font-label);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-align: center;
+  padding: 14px var(--col-padding);
+  margin-top: 2rem;
+}
+
+/* --- Responsive --- */
+@media (max-width: 600px) {
+  :root { --col-padding: 1.1rem; }
+  h1 { font-size: 2rem; }
+}
+
+/* ===============  Contenu spécifique CDM (fusion)  =============== */
+
+/* --- Écrase le max-width de style.css pour le layout --- */
+body > .layout {
+  max-width: 1500px !important; /* Force la largeur */
+  padding: 0 2rem;
+}
+
+/* --- Layout deux colonnes centré --- */
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 1.5rem;
+  margin: 0 auto;
+}
+
+.main {
+  background: var(--blanc);
+  padding: 2.5rem 2.5rem;
+  margin-top: 2.5rem;
+  margin-bottom: 2.5rem;
+  border-top: 4px solid var(--rouge);
+  border-left: 1px solid #E0E0E0;
+  border-right: 1px solid #E0E0E0;
+  border-bottom: 1px solid #E0E0E0;
+}
+
+.main > h1::before {
+  content: '';
+  display: block;
+  height: 4px;
+  background: var(--rouge);
+  width: 72px;
+  margin-bottom: 1.25rem;
+}
+
+.main > h1 {
+  padding-top: 1.5rem;
+  font-size: clamp(1.8rem, 2.5vw, 2.8rem);
+}
+
+.main > p:first-of-type {
+  font-family: var(--font-label);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--gris-fonce);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  border-left: 4px solid var(--rouge);
+  border-radius: 0;
+  padding-left: 1rem;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+.main > p:nth-of-type(2) {
+  font-family: var(--font-label);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--rouge-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 0.5rem;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 1.2rem;
+  margin-bottom: 1rem;
+  padding-left: 0;
+}
+
+li {
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--blanc);
+  background-color: var(--anthracite);
+  padding: 4px 13px;
+  position: relative;
+}
+
+li::after {
+  content: '';
+  position: absolute;
+  right: -5px;
+  top: 0;
+  height: 100%;
+  width: 5px;
+  background-color: var(--rouge);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+
+.bloc-stats {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #1a1a1a;
+  padding: 1.25rem 1.5rem;
+  background: #F8F8F8;
+  border-left: 5px solid var(--rouge);
+  border-radius: 0;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 1.25rem;
+}
+
+.bloc-stats::before {
+  content: "104";
+  font-family: var(--font-titre);
+  font-size: 5rem;
+  font-weight: 700;
+  color: #EBEBEB;
+  position: absolute;
+  top: -0.5rem;
+  right: 1rem;
+  line-height: 1;
+  user-select: none;
+  pointer-events: none;
+}
+
+.accroche {
+  font-family: var(--font-titre);
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--rouge);
+  border-top: 2px solid #EBEBEB;
+  border-bottom: 2px solid #EBEBEB;
+  padding: 0.9rem 0;
+  margin: 0.5rem 0 1.25rem;
+}
+
+.lien-bas {
+  margin-bottom: 0;
+}
+
+.sidebar {
+  padding: 2.5rem 0 2.5rem 1.25rem;
+  max-width: 380px;
+}
+
+.main {
+  min-width: 0;
+}
+
+.sb-titre {
+  font-family: var(--font-titre);
+  font-size: 0.62rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--blanc);
+  background-color: var(--anthracite);
+  padding: 5px 10px;
+  display: block;
+  margin-bottom: 0 !important;
+  margin-top: 1.25rem;
+}
+
+.sb-titre:first-child {
+  margin-top: 0;
+}
+
+.sb-match {
+  background: var(--blanc);
+  padding: 1rem 0.8rem;
+  border-bottom: 1px solid #F0F0F0;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  margin-bottom: 0 !important;
+}
+
+.sb-match .team-left {
+  font-family: var(--font-label);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--noir);
+  text-transform: uppercase;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding-right: 0.5rem;
+}
+
+.sb-match .team-right {
+  font-family: var(--font-label);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--noir);
+  text-transform: uppercase;
+  text-align: right;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding-left: 0.5rem;
+}
+
+.sb-score {
+  font-family: var(--font-titre);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--rouge);
+  text-align: center;
+  padding: 0 6px;
+  white-space: nowrap;
+}
+
+.sb-heure {
+  font-family: var(--font-titre);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--rouge);
+  text-align: center;
+  padding: 0 6px;
+  white-space: nowrap;
+}
+
+.sb-vs {
+  font-family: var(--font-label);
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--gris-moyen);
+  text-align: center;
+  padding: 0 4px;
+  white-space: nowrap;
+}
+
+/* ============================================
+   BANDEAU D'ABONNEMENT
+   ============================================ */
+
+.subscription-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 900px;
+  margin: 40px auto 20px auto; 
+  background: linear-gradient(to right, #0e0505 0%, #2b2222 40%, #c4c4c4 100%);
+  border-top: 4px solid #e50914;
+  border-radius: 12px;
+  padding: 30px 40px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+.banner-left { flex: 1; padding-right: 20px; }
+.brand { display: flex; align-items: center; gap: 8px; margin-bottom: 15px; }
+.red-bar { width: 6px; height: 24px; background-color: #e50914; }
+.brand h2 { font-family: 'Oswald', sans-serif; font-size: 28px; letter-spacing: 3px; margin: 0; }
+.banner-left h1 { font-family: 'Oswald', sans-serif; font-size: 32px; line-height: 1.2; margin: 0 0 15px 0; }
+.highlight { color: #e50914; }
+.description { font-size: 14px; color: #cccccc; max-width: 450px; margin: 0 0 25px 0; line-height: 1.5; }
+.tags { display: flex; gap: 10px; }
+.tag { font-size: 12px; border: 1px solid rgba(255, 255, 255, 0.2); background: rgba(0, 0, 0, 0.2); padding: 6px 14px; border-radius: 20px; color: #e0e0e0; }
+.banner-right { display: flex; flex-direction: column; align-items: center; text-align: center; min-width: 220px; }
+.price-container { display: flex; align-items: flex-start; justify-content: center; font-family: 'Oswald', sans-serif; color: #ffffff; }
+.currency { font-size: 30px; color: #e50914; font-weight: bold; margin-top: 10px; margin-right: 2px; }
+.price { font-size: 80px; line-height: 0.9; font-weight: 700; }
+.duration { font-size: 14px; font-weight: 600; margin: 5px 0 20px 0; color: #ffffff; }
+.sub-text { color: #666666; font-weight: normal; }
+.subscribe-btn { width: 100%; font-family: 'Oswald', sans-serif; background: none; border: 1px solid #333333; color: #000000; font-size: 18px; font-weight: bold; letter-spacing: 1px; padding: 12px 0; border-radius: 8px; cursor: pointer; transition: background 0.3s, color 0.3s; }
+.subscribe-btn:hover { background-color: #000000; color: #ffffff; }
+.conditions { font-size: 10px; color: #888888; text-decoration: none; margin-top: 15px; }
+.conditions:hover { text-decoration: underline; }
+
+/* --- Style du Header Principal --- */
+.site-header { text-align: center; margin: 60px auto 20px auto; max-width: 1500px !important; }
+.site-title { font-family: 'Oswald', sans-serif; font-size: 60px; font-weight: 700; color: #111111; letter-spacing: 2px; margin: 0; text-transform: uppercase; }
+.title-accent { color: #e50914; border-bottom: 3px solid #111111; padding-bottom: 2px; }
+
+.main-nav {
+  width: 100%;
+  max-width: 1200px;
+  margin: 1.5rem auto 0 auto;
+  padding: 0.95rem 0;
+  background: #FFFFFF;
+  border: 1px solid rgba(232, 0, 15, 0.25);
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.05);
+}
+
+.main-nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav li {
+  flex: 1;
+  margin: 0;
+}
+
+.main-nav li + li {
+  border-left: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.main-nav a {
+  display: block;
+  font-family: var(--font-label);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #111111;
+  padding: 0.95rem 0;
+  text-align: center;
+  transition: color 0.25s ease;
+}
+
+.main-nav a:hover,
+.main-nav a:focus {
+  color: var(--rouge);
+}
+
+@media (max-width: 640px) {
+  .main-nav {
+    padding: 0.75rem 0.8rem;
+  }
+  .main-nav ul {
+    flex-wrap: wrap;
+  }
+  .main-nav li {
+    flex: 0 0 48%;
+  }
+  .main-nav a {
+    padding: 0.8rem 0;
+    font-size: 0.88rem;
+  }
+}
+
+/* ============================================
+   SECTION "À LA UNE"
+   ============================================ */
+
+.une-section { max-width: 900px; margin: 3rem auto 2.5rem auto; padding: 0; }
+.une-grand-titre { font-family: var(--font-label); font-size: 1.3rem; font-weight: 700; text-transform: lowercase; color: var(--noir); border-top: 1px solid #D3D3D3; padding-top: 0.6rem; margin-bottom: 1.5rem; text-align: left; }
+.une-conteneur { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: flex-start; }
+.une-media img { width: 100%; height: auto; display: block; object-fit: cover; border-radius: 6px; }
+.une-categorie { font-family: var(--font-label); font-size: 0.95rem; color: var(--gris-moyen); text-transform: capitalize; display: block; margin-bottom: 0.3rem; text-align: left; }
+.une-titre { font-family: var(--font-titre); font-size: clamp(1.5rem, 2.2vw, 2.2rem); font-weight: 700; color: var(--noir); line-height: 1.15; margin: 0 0 1rem 0; text-align: left; }
+.une-description { font-family: var(--font-corps); font-size: 1rem; line-height: 1.6; color: #444444; text-align: left; }
+
+@media (max-width: 900px) {
+  .une-conteneur { grid-template-columns: 1fr; gap: 1.5rem; }
+}
+
+
+/* ===============  a-propos.css (spécifique)  =============== */
+
+body > * { max-width: 1100px; padding-left: 2rem; padding-right: 2rem; }
+
+h1 { padding-top: 3rem; margin-bottom: 1.25rem; font-size: clamp(1.8rem, 3vw, 2.8rem); }
+
+.bloc-stats { font-family: var(--font-label); font-size: 1.3rem; font-weight: 700; text-transform: uppercase; color: var(--rouge); border-bottom: 2px solid var(--noir); padding-bottom: 0.5rem; margin-bottom: 2rem; }
+
+h3 { font-family: var(--font-titre); font-size: 1.5rem; font-weight: 600; line-height: 1.2; text-transform: uppercase; color: var(--noir); border-left: 4px solid var(--rouge); padding-left: 1rem; margin-bottom: 1rem; }
+
+p { font-size: 1rem; line-height: 1.75; color: #333; margin-bottom: 1rem; }
+
+p strong { font-family: var(--font-label); font-size: 0.9rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gris-moyen); }
+
+.grille-groupes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: 2rem auto; max-width: 960px; }
+
+.groupe { background: var(--blanc); border: 1px solid #DDD; border-top: 4px solid var(--noir); padding: 1rem 1.2rem; display: flex; flex-direction: column; gap: 0.5rem; box-shadow: 0 2px 5px rgba(0,0,0,0.04); transition: transform 0.2s ease, border-top-color 0.2s ease; }
+.groupe:hover { transform: translateY(-3px); border-top-color: var(--rouge); }
+
+.groupe strong { font-family: var(--font-titre); font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em; color: var(--blanc); background-color: var(--rouge); display: inline-block; padding: 2px 8px; width: fit-content; }
+
+.groupe span { font-family: var(--font-label); font-size: 0.95rem; font-weight: 600; color: var(--gris-fonce); letter-spacing: 0.02em; line-height: 1.5; }
+
+.accroche { font-family: var(--font-titre); font-size: 1.3rem; font-weight: 700; color: var(--rouge); text-align: center; text-transform: uppercase; border-top: 2px solid var(--gris-clair); border-bottom: 2px solid var(--gris-clair); padding: 1rem 0; margin: 2rem 0; letter-spacing: 0.03em; }
+
+.lien-bas { margin-bottom: 4rem; text-align: center; }
+
+@media (max-width: 900px) {
+  .grille-groupes { grid-template-columns: repeat(3, 1fr); max-width: 720px; }
+}
+
+@media (max-width: 600px) {
+  body > * { padding-left: 1rem; padding-right: 1rem; }
+  .grille-groupes { grid-template-columns: repeat(2, 1fr); max-width: 100%; gap: 0.75rem; }
+  h1 { font-size: 1.7rem; text-align: left; }
+}
+/* ============================================
+   main.css — feuille consolidée
+   Fusion de : style.css + CDM.css + a-propos.css
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Barlow+Condensed:wght@400;600;700&display=swap');
+
+/* --- Tokens --- */
+:root {
+  --rouge:      #E8000F;
+  --rouge-dark: #B50009;
+  --noir:       #0F0F0F;
+  --anthracite: #1C1C1C;
+  --gris-fonce: #2E2E2E;
+  --gris-moyen: #767676;
+  --gris-clair: #F0F0F0;
+  --blanc:      #FFFFFF;
+  --or:         #C8A84B;
+
+  --font-titre: 'Oswald', 'Arial Narrow', sans-serif;
+  --font-corps: 'Source Serif 4', Georgia, serif;
+  --font-label: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+
+  --max-width:   860px;
+  --col-padding: 2rem;
+}
+
+/* --- Reset & base --- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { font-size: 16px; }
+
+body {
+  background-color: var(--gris-clair);
+  color: var(--noir);
+  font-family: var(--font-corps);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* --- Bandeau supérieur --- */
+body::before {
+  content: "L'ÉQUIPE 21  ·  ÉDITION SPÉCIALE  ·  COUPE DU MONDE 2026";
+  display: block;
+  background-color: var(--rouge);
+  color: var(--blanc);
+  font-family: var(--font-label);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-align: center;
+  padding: 7px var(--col-padding);
+  text-transform: uppercase;
+}
+
+/* --- Conteneur principal --- */
+body > * {
+  max-width: var(--max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--col-padding);
+  padding-right: var(--col-padding);
+}
+
+/* --- Filet rouge avant le H1 --- */
+body > h1 {
+  padding-top: 3rem;
+  padding-bottom: 0;
+  position: relative;
+  margin-top: 0;
+}
+
+body > h1::before {
+  content: '';
+  display: block;
+  height: 4px;
+  background: var(--rouge);
+  width: 72px;
+  margin-bottom: 1.25rem;
+}
+
+/* --- Manchette principale (H1) --- */
+h1 {
+  font-family: var(--font-titre);
+  font-size: clamp(2rem, 5.5vw, 3.6rem);
+  font-weight: 700;
+  line-height: 1.05;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  color: var(--noir);
+  margin-bottom: 1.5rem;
+}
+
+h1 em {
+  font-style: normal;
+  color: var(--rouge);
+}
+
+/* --- Paragraphes courants --- */
+p {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: #222;
+  margin-bottom: 1.2rem;
+}
+
+/* --- Liens boutons --- */
+a {
+  font-family: var(--font-label);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--blanc);
+  background-color: var(--rouge);
+  text-decoration: none;
+  padding: 8px 20px;
+  display: inline-block;
+  transition: background-color 0.15s ease;
+}
+
+a:hover,
+a:focus {
+  background-color: var(--rouge-dark);
+  outline: none;
+}
+
+/* --- Pied de page --- */
+body::after {
+  content: "© L'Équipe 21  ·  Tous droits réservés";
+  display: block;
+  background-color: var(--anthracite);
+  color: var(--gris-moyen);
+  font-family: var(--font-label);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-align: center;
+  padding: 14px var(--col-padding);
+  margin-top: 2rem;
+}
+
+/* --- Responsive --- */
+@media (max-width: 600px) {
+  :root { --col-padding: 1.1rem; }
+  h1 { font-size: 2rem; }
+}
+
+/* ===============  Contenu spécifique CDM (fusion)  =============== */
+
+/* --- Écrase le max-width de style.css pour le layout --- */
+body > .layout {
+  max-width: 1500px !important; /* Force la largeur */
+  padding: 0 2rem;
+}
+
+/* --- Layout deux colonnes centré --- */
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 1.5rem;
+  margin: 0 auto;
+}
+
+.main {
+  background: var(--blanc);
+  padding: 2.5rem 2.5rem;
+  margin-top: 2.5rem;
+  margin-bottom: 2.5rem;
+  border-top: 4px solid var(--rouge);
+  border-left: 1px solid #E0E0E0;
+  border-right: 1px solid #E0E0E0;
+  border-bottom: 1px solid #E0E0E0;
+}
+
+.main > h1::before {
+  content: '';
+  display: block;
+  height: 4px;
+  background: var(--rouge);
+  width: 72px;
+  margin-bottom: 1.25rem;
+}
+
+.main > h1 {
+  padding-top: 1.5rem;
+  font-size: clamp(1.8rem, 2.5vw, 2.8rem);
+}
+
+.main > p:first-of-type {
+  font-family: var(--font-label);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--gris-fonce);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  border-left: 4px solid var(--rouge);
+  border-radius: 0;
+  padding-left: 1rem;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+.main > p:nth-of-type(2) {
+  font-family: var(--font-label);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--rouge-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 0.5rem;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 1.2rem;
+  margin-bottom: 1rem;
+  padding-left: 0;
+}
+
+li {
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--blanc);
+  background-color: var(--anthracite);
+  padding: 4px 13px;
+  position: relative;
+}
+
+li::after {
+  content: '';
+  position: absolute;
+  right: -5px;
+  top: 0;
+  height: 100%;
+  width: 5px;
+  background-color: var(--rouge);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+
+.bloc-stats {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #1a1a1a;
+  padding: 1.25rem 1.5rem;
+  background: #F8F8F8;
+  border-left: 5px solid var(--rouge);
+  border-radius: 0;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 1.25rem;
+}
+
+.bloc-stats::before {
+  content: "104";
+  font-family: var(--font-titre);
+  font-size: 5rem;
+  font-weight: 700;
+  color: #EBEBEB;
+  position: absolute;
+  top: -0.5rem;
+  right: 1rem;
+  line-height: 1;
+  user-select: none;
+  pointer-events: none;
+}
+
+.accroche {
+  font-family: var(--font-titre);
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--rouge);
+  border-top: 2px solid #EBEBEB;
+  border-bottom: 2px solid #EBEBEB;
+  padding: 0.9rem 0;
+  margin: 0.5rem 0 1.25rem;
+}
+
+.lien-bas {
+  margin-bottom: 0;
+}
+
+.sidebar {
+  padding: 2.5rem 0 2.5rem 1.25rem;
+  max-width: 380px;
+}
+
+.main {
+  min-width: 0;
+}
+
+.sb-titre {
+  font-family: var(--font-titre);
+  font-size: 0.62rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--blanc);
+  background-color: var(--anthracite);
+  padding: 5px 10px;
+  display: block;
+  margin-bottom: 0 !important;
+  margin-top: 1.25rem;
+}
+
+.sb-titre:first-child {
+  margin-top: 0;
+}
+
+.sb-match {
+  background: var(--blanc);
+  padding: 1rem 0.8rem;
+  border-bottom: 1px solid #F0F0F0;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  margin-bottom: 0 !important;
+}
+
+.sb-match .team-left {
+  font-family: var(--font-label);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--noir);
+  text-transform: uppercase;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding-right: 0.5rem;
+}
+
+.sb-match .team-right {
+  font-family: var(--font-label);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--noir);
+  text-transform: uppercase;
+  text-align: right;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding-left: 0.5rem;
+}
+
+.sb-score {
+  font-family: var(--font-titre);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--rouge);
+  text-align: center;
+  padding: 0 6px;
+  white-space: nowrap;
+}
+
+.sb-heure {
+  font-family: var(--font-titre);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--rouge);
+  text-align: center;
+  padding: 0 6px;
+  white-space: nowrap;
+}
+
+.sb-vs {
+  font-family: var(--font-label);
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--gris-moyen);
+  text-align: center;
+  padding: 0 4px;
+  white-space: nowrap;
+}
+
+/* ============================================
+   BANDEAU D'ABONNEMENT
+   ============================================ */
+
+.subscription-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 900px;
+  margin: 40px auto 20px auto; 
+  background: linear-gradient(to right, #0e0505 0%, #2b2222 40%, #c4c4c4 100%);
+  border-top: 4px solid #e50914;
+  border-radius: 12px;
+  padding: 30px 40px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+.banner-left { flex: 1; padding-right: 20px; }
+.brand { display: flex; align-items: center; gap: 8px; margin-bottom: 15px; }
+.red-bar { width: 6px; height: 24px; background-color: #e50914; }
+.brand h2 { font-family: 'Oswald', sans-serif; font-size: 28px; letter-spacing: 3px; margin: 0; }
+.banner-left h1 { font-family: 'Oswald', sans-serif; font-size: 32px; line-height: 1.2; margin: 0 0 15px 0; }
+.highlight { color: #e50914; }
+.description { font-size: 14px; color: #cccccc; max-width: 450px; margin: 0 0 25px 0; line-height: 1.5; }
+.tags { display: flex; gap: 10px; }
+.tag { font-size: 12px; border: 1px solid rgba(255, 255, 255, 0.2); background: rgba(0, 0, 0, 0.2); padding: 6px 14px; border-radius: 20px; color: #e0e0e0; }
+.banner-right { display: flex; flex-direction: column; align-items: center; text-align: center; min-width: 220px; }
+.price-container { display: flex; align-items: flex-start; justify-content: center; font-family: 'Oswald', sans-serif; color: #ffffff; }
+.currency { font-size: 30px; color: #e50914; font-weight: bold; margin-top: 10px; margin-right: 2px; }
+.price { font-size: 80px; line-height: 0.9; font-weight: 700; }
+.duration { font-size: 14px; font-weight: 600; margin: 5px 0 20px 0; color: #ffffff; }
+.sub-text { color: #666666; font-weight: normal; }
+.subscribe-btn { width: 100%; font-family: 'Oswald', sans-serif; background: none; border: 1px solid #333333; color: #000000; font-size: 18px; font-weight: bold; letter-spacing: 1px; padding: 12px 0; border-radius: 8px; cursor: pointer; transition: background 0.3s, color 0.3s; }
+.subscribe-btn:hover { background-color: #000000; color: #ffffff; }
+.conditions { font-size: 10px; color: #888888; text-decoration: none; margin-top: 15px; }
+.conditions:hover { text-decoration: underline; }
+
+/* --- Style du Header Principal --- */
+.site-header { text-align: center; margin: 60px auto 20px auto; max-width: 1500px !important; }
+.site-title { font-family: 'Oswald', sans-serif; font-size: 60px; font-weight: 700; color: #111111; letter-spacing: 2px; margin: 0; text-transform: uppercase; }
+.title-accent { color: #e50914; border-bottom: 3px solid #111111; padding-bottom: 2px; }
+
+
+/* ===============  a-propos.css (spécifique)  =============== */
+
+body > * { max-width: 1100px; padding-left: 2rem; padding-right: 2rem; }
+
+h1 { padding-top: 3rem; margin-bottom: 1.25rem; font-size: clamp(1.8rem, 3vw, 2.8rem); }
+
+.bloc-stats { font-family: var(--font-label); font-size: 1.3rem; font-weight: 700; text-transform: uppercase; color: var(--rouge); border-bottom: 2px solid var(--noir); padding-bottom: 0.5rem; margin-bottom: 2rem; }
+
+h3 { font-family: var(--font-titre); font-size: 1.5rem; font-weight: 600; line-height: 1.2; text-transform: uppercase; color: var(--noir); border-left: 4px solid var(--rouge); padding-left: 1rem; margin-bottom: 1rem; }
+
+p { font-size: 1rem; line-height: 1.75; color: #333; margin-bottom: 1rem; }
+
+p strong { font-family: var(--font-label); font-size: 0.9rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gris-moyen); }
+
+.grille-groupes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: 2rem auto; max-width: 960px; }
+
+.groupe { background: var(--blanc); border: 1px solid #DDD; border-top: 4px solid var(--noir); padding: 1rem 1.2rem; display: flex; flex-direction: column; gap: 0.5rem; box-shadow: 0 2px 5px rgba(0,0,0,0.04); transition: transform 0.2s ease, border-top-color 0.2s ease; }
+.groupe:hover { transform: translateY(-3px); border-top-color: var(--rouge); }
+
+.groupe strong { font-family: var(--font-titre); font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em; color: var(--blanc); background-color: var(--rouge); display: inline-block; padding: 2px 8px; width: fit-content; }
+
+.groupe span { font-family: var(--font-label); font-size: 0.95rem; font-weight: 600; color: var(--gris-fonce); letter-spacing: 0.02em; line-height: 1.5; }
+
+.accroche { font-family: var(--font-titre); font-size: 1.3rem; font-weight: 700; color: var(--rouge); text-align: center; text-transform: uppercase; border-top: 2px solid var(--gris-clair); border-bottom: 2px solid var(--gris-clair); padding: 1rem 0; margin: 2rem 0; letter-spacing: 0.03em; }
+
+.lien-bas { margin-bottom: 4rem; text-align: center; }
+
+@media (max-width: 900px) {
+  .grille-groupes { grid-template-columns: repeat(3, 1fr); max-width: 720px; }
+}
+
+@media (max-width: 600px) {
+  body > * { padding-left: 1rem; padding-right: 1rem; }
+  .grille-groupes { grid-template-columns: repeat(2, 1fr); max-width: 100%; gap: 0.75rem; }
+  h1 { font-size: 1.7rem; text-align: left; }
+}
